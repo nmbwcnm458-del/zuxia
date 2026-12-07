@@ -3,6 +3,10 @@ import json
 import re
 import time
 import os
+import subprocess
+import shutil
+import socket
+from pathlib import Path
 from datetime import datetime
 
 import requests
@@ -37,6 +41,94 @@ BANK_FILE = os.path.join(
     BASE_DIR,
     "question_bank.json"
 )
+
+
+# Edge CDP 启动配置
+EDGE_PROFILE_DIR = os.path.join(
+    os.environ.get("LOCALAPPDATA", BASE_DIR),
+    "DeepSeekZuxiaAuto",
+    "EdgeProfile"
+)
+
+
+def find_edge_executable():
+    """查找 Microsoft Edge 程序路径。"""
+    candidates = [
+        os.path.join(
+            os.environ.get("PROGRAMFILES(X86)", r"C:\\Program Files (x86)"),
+            "Microsoft", "Edge", "Application", "msedge.exe"
+        ),
+        os.path.join(
+            os.environ.get("PROGRAMFILES", r"C:\\Program Files"),
+            "Microsoft", "Edge", "Application", "msedge.exe"
+        ),
+        os.path.join(
+            os.environ.get("LOCALAPPDATA", ""),
+            "Microsoft", "Edge", "Application", "msedge.exe"
+        ),
+        shutil.which("msedge.exe"),
+        shutil.which("msedge"),
+    ]
+
+    for candidate in candidates:
+        if candidate and os.path.isfile(candidate):
+            return candidate
+    return None
+
+
+def cdp_port_is_open(host="127.0.0.1", port=9222):
+    """检查本机 CDP 端口是否已经监听。"""
+    try:
+        with socket.create_connection((host, port), timeout=0.5):
+            return True
+    except OSError:
+        return False
+
+
+def launch_edge_cdp(port=9222):
+    """使用独立用户目录启动 Edge，并开放本机 CDP 调试端口。"""
+    edge = find_edge_executable()
+    if not edge:
+        raise RuntimeError(
+            "没有找到 Microsoft Edge。请确认已安装 Edge，"
+            "或将 msedge.exe 加入 PATH。"
+        )
+
+    port = int(port)
+    if not (1 <= port <= 65535):
+        raise ValueError("CDP 端口必须在 1-65535 之间。")
+
+    if cdp_port_is_open(port=port):
+        return False, f"127.0.0.1:{port} 已经在监听，直接使用现有浏览器。"
+
+    os.makedirs(EDGE_PROFILE_DIR, exist_ok=True)
+    args = [
+        edge,
+        f"--remote-debugging-port={port}",
+        "--remote-debugging-address=127.0.0.1",
+        f"--user-data-dir={EDGE_PROFILE_DIR}",
+        "--no-first-run",
+        "--no-default-browser-check",
+        "about:blank",
+    ]
+    subprocess.Popen(
+        args,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+        creationflags=getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
+    )
+
+    # 最多等待约 10 秒，确认 CDP 端口启动
+    deadline = time.time() + 10
+    while time.time() < deadline:
+        if cdp_port_is_open(port=port):
+            return True, f"Edge 已启动，CDP 地址：http://127.0.0.1:{port}"
+        time.sleep(0.25)
+
+    raise RuntimeError(
+        f"Edge 已尝试启动，但 {port} 端口未能在 10 秒内监听。"
+        "请检查是否有其他程序占用该端口。"
+    )
 
 
 # ============================================================
@@ -566,6 +658,167 @@ class Worker(QThread):
                 return True
 
         return False
+
+    # ========================================================
+    # 识别失败页并从右侧目录选择尚未尝试的课时
+    # 页面 DOM 来自用户提供的真实 HTML：
+    # .el-menu-item.success = 已通过；.faild = 已失败；无状态类 = 未完成/未尝试
+    # ========================================================
+
+    def is_failure_page(self, page):
+        try:
+            text = page.locator("body").inner_text(timeout=2000)
+            return any(word in text for word in ["考评失败", "测评失败", "很遗憾！错了", "很遗憾!错了"])
+        except Exception:
+            return False
+
+    def click_next_uncompleted_course(self, page):
+        """从课程目录选择下一个真正未尝试的课时。
+
+        注意：失败结果页中，当前课时有时暂时只有 is-active，
+        网站尚未把 faild 状态写入 DOM。此时不能把当前课时再次当作待选项。
+        """
+        try:
+            items = page.locator(".course-menu li.el-menu-item")
+            total = items.count()
+            pending = []
+            failed = []
+            passed = 0
+            active_name = ""
+
+            for i in range(total):
+                item = items.nth(i)
+                cls = (item.get_attribute("class") or "").split()
+                try:
+                    name = item.locator("span.default").inner_text(timeout=1000).strip()
+                except Exception:
+                    name = item.inner_text(timeout=1000).strip()
+
+                if "success" in cls:
+                    passed += 1
+                elif "faild" in cls:
+                    failed.append(name)
+                elif "is-active" in cls or "menu-active" in cls:
+                    # 当前课时即使暂时没有 faild，也不能再次选择。
+                    active_name = name
+                else:
+                    pending.append((i, name))
+
+            self.log.emit(
+                f"目录扫描：共 {total} 个课时，已通过 {passed} 个，"
+                f"未尝试 {len(pending)} 个，失败记录 {len(failed)} 个。"
+            )
+            if active_name:
+                self.log.emit(f"当前课时（本轮跳过）：{active_name}")
+
+            if not pending:
+                if failed:
+                    self.log.emit("⚠ 当前没有其他未尝试课时，失败课时不会被算作完成：" + "、".join(failed[:8]))
+                else:
+                    self.log.emit("🎉 右侧目录所有课时均已通过，任务完成。")
+                return False
+
+            index, name = pending[0]
+            item = items.nth(index)
+
+            # 找到所属章节；章节折叠时先展开。
+            chapter = item.locator("xpath=ancestor::li[contains(@class,'el-submenu')][1]")
+            submenu = chapter.locator(":scope > ul.el-menu")
+            try:
+                if not submenu.is_visible():
+                    chapter.locator(":scope > .el-submenu__title").click(timeout=3000)
+                    page.wait_for_timeout(300)
+            except Exception as exc:
+                self.log.emit(f"⚠ 展开课时所属章节时出现提示：{exc}")
+
+            # 重新获取 locator，避免章节展开造成旧节点失效。
+            item = page.locator(".course-menu li.el-menu-item").nth(index)
+            item.scroll_into_view_if_needed(timeout=3000)
+            item.click(timeout=5000)
+            self.log.emit(f"→ 已点击下一个未尝试课时：{name}，等待页面切换……")
+
+            # 确认菜单的活动课时确实切换，避免点击未生效后继续在失败页循环。
+            switched = False
+            for _ in range(12):
+                if self.stop_flag:
+                    return False
+                page.wait_for_timeout(500)
+                try:
+                    active = page.locator(".course-menu li.el-menu-item.is-active, .course-menu li.el-menu-item.menu-active")
+                    active_text = active.first.locator("span").first.inner_text(timeout=800).strip() if active.count() else ""
+                    body = page.locator("body").inner_text(timeout=800)
+                    if active_text == name and not any(k in body for k in ["考评失败", "测评失败", "很遗憾！错了", "很遗憾!错了"]):
+                        switched = True
+                        break
+                    # 菜单状态已经切换到目标课时，即使失败结果区域暂时还在，也继续给页面加载时间。
+                    if active_text == name and active_text != active_name:
+                        switched = True
+                        break
+                except Exception:
+                    continue
+
+            if not switched:
+                self.log.emit(f"⚠ 已点击“{name}”，但暂未确认页面切换；停止本轮，避免重复点击。")
+                return False
+
+            self.log.emit(f"✓ 已切换到课时：{name}")
+            page.wait_for_timeout(500)
+            return True
+
+        except Exception as exc:
+            self.log.emit(f"✗ 扫描/选择右侧课时目录失败：{exc}")
+            return False
+
+    def wait_success_auto_redirect(self, page):
+        self.log.emit("✓ 检测到考评成功，等待系统自动倒计时跳转（最多等待 8 秒）……")
+        for _ in range(16):
+            if self.stop_flag:
+                return False
+            time.sleep(0.5)
+            try:
+                body = page.locator("body").inner_text(timeout=1000)
+            except Exception:
+                body = ""
+            if not any(k in body for k in ["本次考评成功", "考评成功", "测评成功"]):
+                self.log.emit("→ 系统已自动跳转，继续处理下一课时。")
+                # 自动跳转可能落在课程详情页；若有“开始测评”按钮则继续点击。
+                self.click_start_test(page)
+                return True
+        self.log.emit("⚠ 等待后成功页仍未自动跳转，程序停止，避免重复操作。")
+        return False
+
+    # ========================================================
+    # 导出失败页面结构，供识别右侧课时目录使用
+    # ========================================================
+
+    def dump_failure_page(self, page):
+
+        try:
+            body_text = page.locator("body").inner_text(timeout=3000)
+        except Exception:
+            body_text = ""
+
+        if not any(word in body_text for word in ["考评失败", "测评失败", "很遗憾"]):
+            return False
+
+        try:
+            stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+            output_dir = Path(BASE_DIR) / "debug_pages"
+            output_dir.mkdir(parents=True, exist_ok=True)
+
+            html_path = output_dir / f"failure_{stamp}.html"
+            text_path = output_dir / f"failure_{stamp}.txt"
+
+            html_path.write_text(page.content(), encoding="utf-8")
+            text_path.write_text(body_text, encoding="utf-8")
+
+            self.log.emit("⚠ 检测到考评失败页面，已导出页面结构：")
+            self.log.emit(str(html_path))
+            self.log.emit(str(text_path))
+            return True
+        except Exception as exc:
+            self.log.emit(f"⚠ 导出失败页面结构时出错：{exc}")
+            return False
 
     # ========================================================
     # 点击开始测评
@@ -1589,52 +1842,54 @@ class Worker(QThread):
                 )
 
                 # ------------------------------------------------
-                # 自动开始测评
+                # 自动开始测评（若当前停留在失败页，先从目录切换课时）
                 # ------------------------------------------------
 
-                if not self.is_completed(
-                    page
-                ):
-
-                    self.click_start_test(
-                        page
-                    )
+                if self.is_failure_page(page):
+                    self.dump_failure_page(page)
+                    if not self.click_next_uncompleted_course(page):
+                        raise RuntimeError("当前失败页没有可继续的未完成课时。")
+                    self.click_start_test(page)
+                elif not self.is_completed(page):
+                    self.click_start_test(page)
 
                 # ------------------------------------------------
                 # 开始答题
                 # ------------------------------------------------
 
                 question_number = 0
-
                 empty_retry = 0
+                failure_page_dumped = False
 
                 while not self.stop_flag:
 
                     # ============================================
-                    # 第一优先级：检测完成
+                    # 成功页：等待网站自己的 5 秒自动跳转
                     # ============================================
 
-                    if self.is_completed(
-                        page
-                    ):
-
-                        self.log.emit(
-                            ""
-                        )
-
-                        self.log.emit(
-                            "🎉 检测到考评成功！"
-                        )
-
-                        self.log.emit(
-                            "本次测评已经完成。"
-                        )
-
-                        self.log.emit(
-                            "自动刷题已停止。"
-                        )
-
+                    if self.is_completed(page):
+                        if self.wait_success_auto_redirect(page):
+                            question_number = 0
+                            empty_retry = 0
+                            failure_page_dumped = False
+                            continue
                         break
+
+                    # ============================================
+                    # 失败页：导出诊断并选择下一个未完成课时
+                    # ============================================
+
+                    if self.is_failure_page(page):
+                        if not failure_page_dumped:
+                            failure_page_dumped = self.dump_failure_page(page)
+                        if not self.click_next_uncompleted_course(page):
+                            break
+                        question_number = 0
+                        empty_retry = 0
+                        failure_page_dumped = False
+                        self.click_start_test(page)
+                        time.sleep(0.8)
+                        continue
 
                     # ============================================
                     # 提取题目
@@ -1650,22 +1905,12 @@ class Worker(QThread):
                     # 再次检测完成
                     # ============================================
 
-                    if self.is_completed(
-                        page
-                    ):
-
-                        self.log.emit(
-                            ""
-                        )
-
-                        self.log.emit(
-                            "🎉 检测到考评成功！"
-                        )
-
-                        self.log.emit(
-                            "本次测评已经完成。"
-                        )
-
+                    if self.is_completed(page):
+                        if self.wait_success_auto_redirect(page):
+                            question_number = 0
+                            empty_retry = 0
+                            failure_page_dumped = False
+                            continue
                         break
 
                     # ============================================
@@ -1881,14 +2126,12 @@ class Worker(QThread):
                     # 点击下一题
                     # ============================================
 
-                    if self.is_completed(
-                        page
-                    ):
-
-                        self.log.emit(
-                            "🎉 检测到考评成功！"
-                        )
-
+                    if self.is_completed(page):
+                        if self.wait_success_auto_redirect(page):
+                            question_number = 0
+                            empty_retry = 0
+                            failure_page_dumped = False
+                            continue
                         break
 
                     next_clicked = (
@@ -1947,17 +2190,8 @@ class Worker(QThread):
                 )
 
             finally:
-
-                try:
-
-                    if browser:
-
-                        browser.close()
-
-                except Exception:
-
-                    pass
-
+                # connect_over_cdp 连接的是用户启动的 Edge。
+                # 这里只结束 Playwright 连接，不主动关闭整个 Edge 浏览器。
                 self.log.emit(
                     ""
                 )
@@ -2058,6 +2292,16 @@ class MainWindow(QWidget):
 
         row3.addWidget(
             self.port
+        )
+
+        self.edge_button = QPushButton(
+            "启动 Edge（9222）"
+        )
+        self.edge_button.clicked.connect(
+            self.start_edge
+        )
+        row3.addWidget(
+            self.edge_button
         )
 
         layout.addLayout(
@@ -2161,6 +2405,23 @@ class MainWindow(QWidget):
         )
 
     # ========================================================
+    # 启动 Edge（CDP 9222）
+    # ========================================================
+
+    def start_edge(self):
+        try:
+            port = int(self.port.text().strip() or "9222")
+            started, message = launch_edge_cdp(port)
+            self.append_log(message)
+            if started:
+                self.append_log(
+                    "请在新打开的 Edge 中登录并进入测评页面，"
+                    "然后点击“开始自动测评”。"
+                )
+        except Exception as e:
+            self.append_log(f"启动 Edge 失败：{e}")
+
+    # ========================================================
     # 开始
     # ========================================================
 
@@ -2193,6 +2454,14 @@ class MainWindow(QWidget):
             self.delay.text()
             .strip()
         )
+
+        try:
+            port_number = int(port or "9222")
+            if not (1 <= port_number <= 65535):
+                raise ValueError
+        except ValueError:
+            self.append_log("端口必须是 1-65535 之间的整数。")
+            return
 
         self.log_box.clear()
 
