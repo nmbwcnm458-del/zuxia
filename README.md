@@ -1,9 +1,16 @@
 # 足下成长系统评估刷题  
 对接deepseek API 自动做题
 ## 使用  
-双击运行[edge.bat](https://github.com/nmbwcnm458-del/zuxia/releases/download/v0.2/edge.bat)  
-打开浏览器后登陆账号，打开评估做题页面  
-运行[ZuxiaAuto.exe](https://github.com/nmbwcnm458-del/zuxia/releases/download/v0.2/ZuxiaAuto.exe)  
+### 依赖
+requests  
+pySide6  
+playwright  
+```
+pip install requests pySide6 playwright
+```
+运行[main.py](https://github.com/nmbwcnm458-del/zuxia/releases/download/)  
+出现界面后点击启动Edge(9222)  
+登陆账号打开评估页面即可  
 运行后题库保存至question_bank.json
 ## 项目情况  
 目前项目功能还没有完善，还有bug  
