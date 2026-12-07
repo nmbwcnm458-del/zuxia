@@ -1,0 +1,1720 @@
+[
+  {
+    "question": "关于渐变工具的使用操作，以下说法正确的有哪些？",
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:31:59",
+    "last_seen": "2026-12-06T22:31:59"
+  },
+  {
+    "question": "使用油漆桶工具进行填充操作时，不能选择以下哪种填充内容？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:32:53",
+    "last_seen": "2026-12-06T22:32:53"
+  },
+  {
+    "question": "以下属于渐变、油漆桶和吸管工具组核心功能的有哪些？",
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:32:59",
+    "last_seen": "2026-12-06T22:32:59"
+  },
+  {
+    "question": "吸管工具只能拾取图像中的颜色设置为前景色，无法设置为背景色。",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:33:04",
+    "last_seen": "2026-12-06T22:33:04"
+  },
+  {
+    "question": "在数字图像编辑的绘制工具中，能够快速拾取图像任意位置颜色值的工具是以下哪一项？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:33:10",
+    "last_seen": "2026-12-06T22:33:10"
+  },
+  {
+    "question": "在Photoshop修复与修补工具组中，不需要手动取样即可快速去除照片中细小污点、瑕疵的工具是以下哪一项？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:33:22",
+    "last_seen": "2026-12-06T22:33:22"
+  },
+  {
+    "question": "下列工具中，属于Photoshop修复与修补工具组的有哪些？",
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:33:27",
+    "last_seen": "2026-12-06T22:33:27"
+  },
+  {
+    "question": "使用Photoshop修补工具时，若要将选中的瑕疵区域替换为其他完好区域的内容，应将修补选项设置为以下哪一种模式？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:33:35",
+    "last_seen": "2026-12-06T22:33:35"
+  },
+  {
+    "question": "使用Photoshop的污点修复画笔工具去除照片污点时，必须先按住Alt键进行手动取样才能完成修复操作。",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:33:40",
+    "last_seen": "2026-12-06T22:33:40"
+  },
+  {
+    "question": "下列关于修复画笔工具的说法，正确的有哪些？",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:33:47",
+    "last_seen": "2026-12-06T22:33:47"
+  },
+  {
+    "question": "下列工具中，不属于数字图像编辑软件修饰类工具的是？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:37:34",
+    "last_seen": "2026-12-06T22:37:34"
+  },
+  {
+    "question": "使用仿制图章修饰工具时，需要先按住Alt键点击目标源区域完成采样，再在需要修复的区域涂抹即可完成仿制修复。",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:37:39",
+    "last_seen": "2026-12-06T22:37:39"
+  },
+  {
+    "question": "使用修饰工具处理人像类图像时，下列操作符合合理修图原则的有？",
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:37:45",
+    "last_seen": "2026-12-06T22:37:45"
+  },
+  {
+    "question": "下列属于数字图像编辑常用修饰工具的有？",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:37:52",
+    "last_seen": "2026-12-06T22:37:52"
+  },
+  {
+    "question": "在Photoshop中使用污点修复画笔工具去除图像小污点时，其默认的采样匹配规则是？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:37:58",
+    "last_seen": "2026-12-06T22:37:58"
+  },
+  {
+    "question": "在数字图像编辑的修饰图像操作中，下列不属于擦除工具组的是？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:38:12",
+    "last_seen": "2026-12-06T22:38:12"
+  },
+  {
+    "question": "在数字图像编辑的修饰操作中，使用擦除工具处理图像时，可实现下列哪些效果？",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:38:19",
+    "last_seen": "2026-12-06T22:38:19"
+  },
+  {
+    "question": "下列关于擦除工具的说法中，正确的有哪些？",
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:38:26",
+    "last_seen": "2026-12-06T22:38:26"
+  },
+  {
+    "question": "使用魔术橡皮擦工具擦除图像时，容差值设置越大，可擦除的颜色范围越广。",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:38:31",
+    "last_seen": "2026-12-06T22:38:31"
+  },
+  {
+    "question": "使用背景擦除工具擦除图像背景时，如果希望保留前景对象的边缘不受影响，应调整下列哪个参数？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:38:37",
+    "last_seen": "2026-12-06T22:38:37"
+  },
+  {
+    "question": "选择 “图像> 图像旋转 > 180 度” 命令的作用是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:38:52",
+    "last_seen": "2026-12-06T22:38:52"
+  },
+  {
+    "question": "“变换” 子菜单中的 “透视” 命令可以使图像产生透视效果。（）",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:38:58",
+    "last_seen": "2026-12-06T22:38:58"
+  },
+  {
+    "question": "以下哪个命令不属于 “变换” 子菜单？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:39:04",
+    "last_seen": "2026-12-06T22:39:04"
+  },
+  {
+    "question": "“透视裁剪” 工具的主要作用是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:39:09",
+    "last_seen": "2026-12-06T22:39:09"
+  },
+  {
+    "question": "启用 “裁剪” 工具的快捷键是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:39:15",
+    "last_seen": "2026-12-06T22:39:15"
+  },
+  {
+    "question": "启用 “注释” 工具的方法不包括以下哪项？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:39:28",
+    "last_seen": "2026-12-06T22:39:28"
+  },
+  {
+    "question": "“标尺” 工具属性栏中 “拉直图层” 按钮的作用是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:39:34",
+    "last_seen": "2026-12-06T22:39:34"
+  },
+  {
+    "question": "以下哪个工具可以测量图像中任意两点之间的距离和角度？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:39:40",
+    "last_seen": "2026-12-06T22:39:40"
+  },
+  {
+    "question": "“计数” 工具的主要功能是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:39:46",
+    "last_seen": "2026-12-06T22:39:46"
+  },
+  {
+    "question": "“标尺” 工具的测量数值会显示在其属性栏和控制面板中。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:39:52",
+    "last_seen": "2026-12-06T22:39:52"
+  },
+  {
+    "question": "使用 “移动” 工具移动图像前，需要先？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:40:31",
+    "last_seen": "2026-12-06T22:40:31"
+  },
+  {
+    "question": "启用 “移动” 工具的快捷键是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:40:38",
+    "last_seen": "2026-12-06T22:40:38"
+  },
+  {
+    "question": "删除图像的方法不包括以下哪项？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:40:43",
+    "last_seen": "2026-12-06T22:40:43"
+  },
+  {
+    "question": "以下哪种方法不能复制图像？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:40:49",
+    "last_seen": "2026-12-06T22:40:49"
+  },
+  {
+    "question": "以下属于移动图像的方法有？",
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:41:17",
+    "last_seen": "2026-12-06T22:41:17"
+  },
+  {
+    "question": "下列工具中，可直接绘制不规则路径的是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:41:55",
+    "last_seen": "2026-12-06T22:41:55"
+  },
+  {
+    "question": "使用 “添加锚点” 工具在路径上添加锚点时，若想同时建立曲线段，应执行的操作是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:42:01",
+    "last_seen": "2026-12-06T22:42:01"
+  },
+  {
+    "question": "“路径选择” 工具可以调整路径中单个锚点的位置，改变路径弧度。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:42:07",
+    "last_seen": "2026-12-06T22:42:07"
+  },
+  {
+    "question": "下列哪项不属于 “直接选择” 工具的功能范畴？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:42:14",
+    "last_seen": "2026-12-06T22:42:14"
+  },
+  {
+    "question": "下列关于路径工具的快捷键，说法正确的是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:42:21",
+    "last_seen": "2026-12-06T22:42:21"
+  },
+  {
+    "question": "在 “矩形” 工具选项栏中，不能设置的参数是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:42:34",
+    "last_seen": "2026-12-06T22:42:34"
+  },
+  {
+    "question": "使用 “自定形状” 工具创建图形时，正确选择预设图形的操作是在哪个选项中设置？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:42:40",
+    "last_seen": "2026-12-06T22:42:40"
+  },
+  {
+    "question": "下列哪项不属于 “直线” 工具的功能范畴？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:42:46",
+    "last_seen": "2026-12-06T22:42:46"
+  },
+  {
+    "question": "使用 “椭圆” 工具绘制正圆形时，需要配合哪个键进行操作？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:42:51",
+    "last_seen": "2026-12-06T22:42:51"
+  },
+  {
+    "question": "下列操作中，属于绘图工具相关操作的有？",
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:42:58",
+    "last_seen": "2026-12-06T22:42:58"
+  },
+  {
+    "question": "在常用数字图像编辑软件中，创建完成的3D图形无法再调整空间旋转角度，只能删除后重新创建。",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:43:11",
+    "last_seen": "2026-12-06T22:43:11"
+  },
+  {
+    "question": "在常用数字图像编辑软件（如Photoshop）中，下列哪个功能入口可以直接创建基础3D图形？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:43:16",
+    "last_seen": "2026-12-06T22:43:16"
+  },
+  {
+    "question": "在数字图像编辑软件中创建3D图形时，可设置的核心参数包含下列哪些？",
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:43:22",
+    "last_seen": "2026-12-06T22:43:22"
+  },
+  {
+    "question": "下列选项中，不属于常见基础3D图形类型的是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:43:28",
+    "last_seen": "2026-12-06T22:43:28"
+  },
+  {
+    "question": "下列关于3D图形编辑与使用的说法，正确的有？",
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:43:34",
+    "last_seen": "2026-12-06T22:43:34"
+  },
+  {
+    "question": "“色彩平衡” 对话框中，“色调平衡” 不包括以下哪个选项？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:43:47",
+    "last_seen": "2026-12-06T22:43:47"
+  },
+  {
+    "question": "“色彩平衡” 命令只能调整图像的中间调，不能调整阴影和高光。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:43:53",
+    "last_seen": "2026-12-06T22:43:53"
+  },
+  {
+    "question": "打开 “色彩平衡” 对话框的快捷键是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:43:59",
+    "last_seen": "2026-12-06T22:43:59"
+  },
+  {
+    "question": "“色相 / 饱和度” 对话框中的 “着色” 选项的作用是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:44:04",
+    "last_seen": "2026-12-06T22:44:04"
+  },
+  {
+    "question": "使用 “色相 / 饱和度” 命令将 “饱和度” 调至 - 100，可将图像转为灰度图。（）",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:44:10",
+    "last_seen": "2026-12-06T22:44:10"
+  },
+  {
+    "question": "“色调分离” 命令通过调整什么来分离图像色调？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:44:30",
+    "last_seen": "2026-12-06T22:44:30"
+  },
+  {
+    "question": "以下可以产生黑白效果的命令有？",
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:44:45",
+    "last_seen": "2026-12-06T22:44:45"
+  },
+  {
+    "question": "“色调均化” 命令的功能是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:44:51",
+    "last_seen": "2026-12-06T22:44:51"
+  },
+  {
+    "question": "下列命令中，不属于该部分的是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:44:59",
+    "last_seen": "2026-12-06T22:44:59"
+  },
+  {
+    "question": "“色调分离” 命令的 “色阶” 数值越大，图像分离出的色调等级越少。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:45:09",
+    "last_seen": "2026-12-06T22:45:09"
+  },
+  {
+    "question": "新建填充图层的方式不包括？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:45:22",
+    "last_seen": "2026-12-06T22:45:22"
+  },
+  {
+    "question": "单击 “创建新的填充和调整图层” 按钮后，不能直接创建的是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:45:28",
+    "last_seen": "2026-12-06T22:45:28"
+  },
+  {
+    "question": "调整图层可以作用于其下方的所有图层，也可通过剪贴蒙版仅作用于单个图层。（）",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:45:34",
+    "last_seen": "2026-12-06T22:45:34"
+  },
+  {
+    "question": "新建调整图层的主要作用是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:45:39",
+    "last_seen": "2026-12-06T22:45:39"
+  },
+  {
+    "question": "填充图层一旦创建，就不能修改填充的颜色或图案。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:45:51",
+    "last_seen": "2026-12-06T22:45:51"
+  },
+  {
+    "question": "图层剪贴蒙版中，下方的图层被称为？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:46:06",
+    "last_seen": "2026-12-06T22:46:06"
+  },
+  {
+    "question": "“拼合图像” 命令会合并所有图层，包括隐藏图层。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:46:11",
+    "last_seen": "2026-12-06T22:46:11"
+  },
+  {
+    "question": "图层组创建后，不能再向其中添加新图层。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:46:17",
+    "last_seen": "2026-12-06T22:46:17"
+  },
+  {
+    "question": "选择图层的方法有？",
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:46:23",
+    "last_seen": "2026-12-06T22:46:23"
+  },
+  {
+    "question": "“合并可见图层” 的快捷键是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:46:29",
+    "last_seen": "2026-12-06T22:46:29"
+  },
+  {
+    "question": "建立新样式时，“包含图层混合选项” 的作用是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:46:59",
+    "last_seen": "2026-12-06T22:46:59"
+  },
+  {
+    "question": "停用图层蒙版的方法是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:47:05",
+    "last_seen": "2026-12-06T22:47:05"
+  },
+  {
+    "question": "下列关于图层蒙版的说法错误的是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:47:11",
+    "last_seen": "2026-12-06T22:47:11"
+  },
+  {
+    "question": "按住 Alt 键单击图层蒙版，会产生什么效果？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:47:17",
+    "last_seen": "2026-12-06T22:47:17"
+  },
+  {
+    "question": "“样式” 控制面板的打开方法是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:47:22",
+    "last_seen": "2026-12-06T22:47:22"
+  },
+  {
+    "question": "打开 “图层样式” 对话框的快捷键或操作不包括？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:47:37",
+    "last_seen": "2026-12-06T22:47:37"
+  },
+  {
+    "question": "下列不属于使用图层特殊效果的方法是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:47:42",
+    "last_seen": "2026-12-06T22:47:42"
+  },
+  {
+    "question": "以下属于图层特殊效果的有？",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:47:48",
+    "last_seen": "2026-12-06T22:47:48"
+  },
+  {
+    "question": "“样式” 选项在 “图层样式” 对话框中，只能应用预设样式，不能自定义。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:47:54",
+    "last_seen": "2026-12-06T22:47:54"
+  },
+  {
+    "question": "下列选项中，不属于图层特殊效果的是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:48:00",
+    "last_seen": "2026-12-06T22:48:00"
+  },
+  {
+    "question": "使用文字工具输入文字后，自动生成的文字图层可直接进行滤镜效果处理。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:48:13",
+    "last_seen": "2026-12-06T22:48:13"
+  },
+  {
+    "question": "使用文字工具创建文字图层时，正确的初始操作是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:48:19",
+    "last_seen": "2026-12-06T22:48:19"
+  },
+  {
+    "question": "下列工具中，可直接创建横排文字图层的是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:48:24",
+    "last_seen": "2026-12-06T22:48:24"
+  },
+  {
+    "question": "下列操作中，属于文字工具相关操作的有？",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:48:30",
+    "last_seen": "2026-12-06T22:48:30"
+  },
+  {
+    "question": "在同一画布上，多次使用文字工具可创建多个相互独立的文字图层。（）",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:48:36",
+    "last_seen": "2026-12-06T22:48:36"
+  },
+  {
+    "question": "下列哪项操作不能实现文字图层的转换？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:48:52",
+    "last_seen": "2026-12-06T22:48:52"
+  },
+  {
+    "question": "文字图层转换为普通像素图层后，若想再次修改文字内容，只能重新创建文字图层。（）",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:48:58",
+    "last_seen": "2026-12-06T22:48:58"
+  },
+  {
+    "question": "将文字图层转换为形状图层时，需要使用的命令是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:49:03",
+    "last_seen": "2026-12-06T22:49:03"
+  },
+  {
+    "question": "下列哪种转换方式不会破坏文字的矢量特性？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:49:17",
+    "last_seen": "2026-12-06T22:49:17"
+  },
+  {
+    "question": "将文字图层转换为智能对象的主要目的是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:49:22",
+    "last_seen": "2026-12-06T22:49:22"
+  },
+  {
+    "question": "下列哪种文字变形效果会使文字呈现出类似波浪的弯曲形态？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:49:36",
+    "last_seen": "2026-12-06T22:49:36"
+  },
+  {
+    "question": "调整文字之间距离（字间距）的设置面板是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:49:54",
+    "last_seen": "2026-12-06T22:49:54"
+  },
+  {
+    "question": "在 “文字变形” 对话框中，预设的变形样式不包括？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:50:00",
+    "last_seen": "2026-12-06T22:50:00"
+  },
+  {
+    "question": "应用文字变形效果后，若想修改变形参数，可再次打开 “文字变形” 对话框进行调整。（）",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:50:06",
+    "last_seen": "2026-12-06T22:50:06"
+  },
+  {
+    "question": "下列哪项操作可实现文字的居中对齐排列？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:50:11",
+    "last_seen": "2026-12-06T22:50:11"
+  },
+  {
+    "question": "下列哪项不属于 “通道选项” 对话框中的设置参数？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:50:25",
+    "last_seen": "2026-12-06T22:50:25"
+  },
+  {
+    "question": "在制作柠檬茶宣传广告的课堂案例中，没有使用到以下哪种操作？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:50:31",
+    "last_seen": "2026-12-06T22:50:31"
+  },
+  {
+    "question": "在 “通道” 控制面板中，创建新通道时，若想通过菜单命令详细设置通道名称、颜色等参数，应选择哪个命令？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:50:37",
+    "last_seen": "2026-12-06T22:50:37"
+  },
+  {
+    "question": "RGB 模式的图像文件包含青色、洋红、黄色和黑色 4 个颜色通道。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:50:43",
+    "last_seen": "2026-12-06T22:50:43"
+  },
+  {
+    "question": "下列操作中，可打开 “通道” 控制面板的是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:50:49",
+    "last_seen": "2026-12-06T22:50:49"
+  },
+  {
+    "question": "下列哪项不属于通道蒙版的功能范畴？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:51:03",
+    "last_seen": "2026-12-06T22:51:03"
+  },
+  {
+    "question": "通道蒙版存储的是图像的色彩信息，而非选区信息。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:51:09",
+    "last_seen": "2026-12-06T22:51:09"
+  },
+  {
+    "question": "再次打开保存过通道蒙版的图像文件时，可通过 “选择> 载入选区” 命令重新载入之前保存的蒙版选区。（）",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:51:15",
+    "last_seen": "2026-12-06T22:51:15"
+  },
+  {
+    "question": "在载入已存储的通道蒙版选区时，若通过 “通道” 控制面板操作，应单击哪个按钮？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:51:21",
+    "last_seen": "2026-12-06T22:51:21"
+  },
+  {
+    "question": "下列关于存储蒙版的说法，正确的是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:51:27",
+    "last_seen": "2026-12-06T22:51:27"
+  },
+  {
+    "question": "在Photoshop的通道控制面板中，默认不包含以下哪类通道？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:51:43",
+    "last_seen": "2026-12-06T22:51:43"
+  },
+  {
+    "question": "下列关于Photoshop通道控制面板的相关说法，正确的有哪些？",
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:52:16",
+    "last_seen": "2026-12-06T22:52:16"
+  },
+  {
+    "question": "通过Photoshop的通道控制面板，可以实现以下哪些操作？",
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:52:24",
+    "last_seen": "2026-12-06T22:52:24"
+  },
+  {
+    "question": "在Photoshop中，按住哪个快捷键单击通道控制面板中的Alpha通道，可以快速载入该通道对应的选区？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:52:36",
+    "last_seen": "2026-12-06T22:52:36"
+  },
+  {
+    "question": "将包含Alpha通道的图像保存为JPG格式时，通道控制面板中的Alpha通道会被自动保留。",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:52:42",
+    "last_seen": "2026-12-06T22:52:42"
+  },
+  {
+    "question": "下列操作中，可以为当前普通图层添加图层蒙版的有？",
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:52:57",
+    "last_seen": "2026-12-06T22:52:57"
+  },
+  {
+    "question": "在Photoshop的图层蒙版中，使用哪种颜色的画笔绘制可以隐藏当前图层的对应区域？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:53:03",
+    "last_seen": "2026-12-06T22:53:03"
+  },
+  {
+    "question": "当用户直接将图层蒙版拖到图层面板的删除按钮上时，系统弹出的选项中，会保留蒙版效果到图层像素本身的是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:53:09",
+    "last_seen": "2026-12-06T22:53:09"
+  },
+  {
+    "question": "在Photoshop中，图层蒙版上的白色区域代表完全显示当前图层的对应内容。",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:53:16",
+    "last_seen": "2026-12-06T22:53:16"
+  },
+  {
+    "question": "下列关于Photoshop图层蒙版的说法，正确的有？",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:53:22",
+    "last_seen": "2026-12-06T22:53:22"
+  },
+  {
+    "question": "下列关于剪切蒙版的说法中，正确的有哪些？",
+    "answers": [
+      "A",
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:54:12",
+    "last_seen": "2026-12-06T22:54:12"
+  },
+  {
+    "question": "在数字图像编辑中，剪切蒙版的核心作用是以下哪一项？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:54:22",
+    "last_seen": "2026-12-06T22:54:22"
+  },
+  {
+    "question": "创建剪切蒙版后，修改基底图层的形状不会影响上方被蒙版图层的显示范围。",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:54:29",
+    "last_seen": "2026-12-06T22:54:29"
+  },
+  {
+    "question": "在Photoshop软件中，创建剪切蒙版的默认快捷键是以下哪一个？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:54:35",
+    "last_seen": "2026-12-06T22:54:35"
+  },
+  {
+    "question": "矢量蒙版和图层蒙版的区别有以下哪些？",
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:55:01",
+    "last_seen": "2026-12-06T22:55:01"
+  },
+  {
+    "question": "矢量蒙版可以直接使用橡皮擦工具对其显示区域进行修改。",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:55:08",
+    "last_seen": "2026-12-06T22:55:08"
+  },
+  {
+    "question": "下列关于矢量蒙版的特点描述，错误的是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:55:14",
+    "last_seen": "2026-12-06T22:55:14"
+  },
+  {
+    "question": "在Photoshop等数字图像编辑软件中，矢量蒙版的创建核心基础是以下哪种元素？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:55:20",
+    "last_seen": "2026-12-06T22:55:20"
+  },
+  {
+    "question": "以下操作中，可以用来创建矢量蒙版的有哪些？",
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:55:41",
+    "last_seen": "2026-12-06T22:55:41"
+  },
+  {
+    "question": "选择 “滤镜> 上次滤镜操作” 命令，或按 Alt+Ctrl+F 组合键，可重复使用上一次应用的滤镜。（）",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:55:56",
+    "last_seen": "2026-12-06T22:55:56"
+  },
+  {
+    "question": "下列关于滤镜与图像模式的描述，正确的有？",
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:57:18",
+    "last_seen": "2026-12-06T22:57:18"
+  },
+  {
+    "question": "下列关于 “液化” 滤镜的快捷键，说法正确的是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:57:28",
+    "last_seen": "2026-12-06T22:57:28"
+  },
+  {
+    "question": "打开 “Camera Raw” 滤镜的正确菜单路径是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:57:34",
+    "last_seen": "2026-12-06T22:57:34"
+  },
+  {
+    "question": "下列哪种图像模式无法使用任何滤镜？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:57:42",
+    "last_seen": "2026-12-06T22:57:42"
+  },
+  {
+    "question": "下列操作中，属于特定滤镜效果应用的有？",
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:58:08",
+    "last_seen": "2026-12-06T22:58:08"
+  },
+  {
+    "question": "“Neural Filters” 滤镜对话框中，若滤镜列表右侧显示云图标，意味着该滤镜需要？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:58:17",
+    "last_seen": "2026-12-06T22:58:17"
+  },
+  {
+    "question": "下列滤镜中，专门用于处理相机照片，可调整图像色调曲线、细节的是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:58:23",
+    "last_seen": "2026-12-06T22:58:23"
+  },
+  {
+    "question": "“像素化” 滤镜组的核心功能是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:58:30",
+    "last_seen": "2026-12-06T22:58:30"
+  },
+  {
+    "question": "制作画展门票的课堂案例中，使用了滤镜库中的 “纹理化”“干画笔” 和 “阴影线” 命令调整图像效果。（）",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:58:42",
+    "last_seen": "2026-12-06T22:58:42"
+  },
+  {
+    "question": "对图像局部使用滤镜时，若不进行选区羽化操作，滤镜效果与原图边缘会出现明显生硬的过渡痕迹。（）",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:59:02",
+    "last_seen": "2026-12-06T22:59:02"
+  },
+  {
+    "question": "下列操作中，属于滤镜使用技巧应用的有？",
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:59:46",
+    "last_seen": "2026-12-06T22:59:46"
+  },
+  {
+    "question": "对图像局部使用滤镜时，为了使滤镜效果与原图自然融合，通常需要先对选区进行什么操作？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T22:59:52",
+    "last_seen": "2026-12-06T22:59:52"
+  },
+  {
+    "question": "对通道使用滤镜时，下列描述正确的是？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:00:28",
+    "last_seen": "2026-12-06T23:00:28"
+  },
+  {
+    "question": "将普通图层转换为智能对象图层，以便应用可调节参数的智能滤镜，应选择的菜单命令是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:00:34",
+    "last_seen": "2026-12-06T23:00:34"
+  },
+  {
+    "question": "当Photoshop动作控制面板中的红色圆形录制按钮处于点亮状态时，代表系统正在录制用户当前的操作步骤。",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:00:51",
+    "last_seen": "2026-12-06T23:00:51"
+  },
+  {
+    "question": "在Photoshop动作控制面板中，三角形样式的播放按钮的核心作用是以下哪一项？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:00:57",
+    "last_seen": "2026-12-06T23:00:57"
+  },
+  {
+    "question": "Photoshop动作控制面板中可实现的操作包含以下哪些选项？",
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:01:07",
+    "last_seen": "2026-12-06T23:01:07"
+  },
+  {
+    "question": "下列关于Photoshop动作控制面板的相关说法，正确的有哪些？",
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:01:24",
+    "last_seen": "2026-12-06T23:01:24"
+  },
+  {
+    "question": "下列功能中，不属于Photoshop动作控制面板默认提供的功能的是哪一项？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:01:30",
+    "last_seen": "2026-12-06T23:01:30"
+  },
+  {
+    "question": "在Photoshop中创建动作时，必须先按下录制按钮，再执行需要被录制的操作步骤，操作才能被成功录入动作中。",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:01:47",
+    "last_seen": "2026-12-06T23:01:47"
+  },
+  {
+    "question": "在Photoshop创建动作的过程中，下列哪项操作无法被直接录制进动作中？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:01:55",
+    "last_seen": "2026-12-06T23:01:55"
+  },
+  {
+    "question": "在Photoshop点击创建新动作按钮后，弹出的设置对话框中可以进行以下哪些参数配置？",
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:02:02",
+    "last_seen": "2026-12-06T23:02:02"
+  },
+  {
+    "question": "在Photoshop中进行创建动作的操作时，第一步应当执行下列哪项操作？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:02:08",
+    "last_seen": "2026-12-06T23:02:08"
+  },
+  {
+    "question": "下列关于Photoshop创建动作的注意事项，说法正确的有？",
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:02:14",
+    "last_seen": "2026-12-06T23:02:14"
+  },
+  {
+    "question": "数字图像编辑软件无需安装任何额外插件，即可直接编辑所有类型的矢量图形文件。",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:02:35",
+    "last_seen": "2026-12-06T23:02:35"
+  },
+  {
+    "question": "在主流数字图像编辑软件中，新建空白图像文件的通用快捷键是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:02:41",
+    "last_seen": "2026-12-06T23:02:41"
+  },
+  {
+    "question": "下列操作中，属于数字图像编辑软件基础操作范畴的有？",
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:02:48",
+    "last_seen": "2026-12-06T23:02:48"
+  },
+  {
+    "question": "下列软件中，属于常用数字图像编辑软件的是？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:02:54",
+    "last_seen": "2026-12-06T23:02:54"
+  },
+  {
+    "question": "下列格式中，属于主流数字图像编辑软件支持的源文件格式的有？",
+    "answers": [
+      "A",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:02:59",
+    "last_seen": "2026-12-06T23:02:59"
+  },
+  {
+    "question": "下列属于数字图像编辑在传媒出版领域的适配要求的有？",
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:03:18",
+    "last_seen": "2026-12-06T23:03:18"
+  },
+  {
+    "question": "数字图像编辑应用于工业缺陷检测场景时，需要满足的特殊要求有？",
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:03:24",
+    "last_seen": "2026-12-06T23:03:24"
+  },
+  {
+    "question": "下列选项中不属于数字图像编辑常见应用领域的是？",
+    "answers": [
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:03:31",
+    "last_seen": "2026-12-06T23:03:31"
+  },
+  {
+    "question": "数字图像编辑用于政务公开宣传物料制作时，只需要考虑美观性，不需要对图像内容的真实性进行核验。",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:03:37",
+    "last_seen": "2026-12-06T23:03:37"
+  },
+  {
+    "question": "针对电商平台商品主图的制作需求，下列数字图像编辑操作优先级最高的是？",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:03:43",
+    "last_seen": "2026-12-06T23:03:43"
+  },
+  {
+    "question": "使用AI辅助图像生成工具时，下列哪类提示词要素对最终生成图像的风格导向作用最显著？",
+    "answers": [
+      "C"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:03:56",
+    "last_seen": "2026-12-06T23:03:56"
+  },
+  {
+    "question": "在使用AI生成图像进行商业设计时，下列说法正确的有？",
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:04:02",
+    "last_seen": "2026-12-06T23:04:02"
+  },
+  {
+    "question": "下列属于AI辅助图像生成工具常规输出参数调节项的有？",
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:04:09",
+    "last_seen": "2026-12-06T23:04:09"
+  },
+  {
+    "question": "下列选项中不属于主流AI辅助图像生成工具的是？",
+    "answers": [
+      "A"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:04:15",
+    "last_seen": "2026-12-06T23:04:15"
+  },
+  {
+    "question": "AI辅助图像生成工具只能生成完全原创的图像内容，不可能出现与现有版权作品相似的内容。",
+    "answers": [
+      "B"
+    ],
+    "source": "DeepSeek",
+    "count": 1,
+    "created": "2026-12-06T23:04:20",
+    "last_seen": "2026-12-06T23:04:20"
+  }
+]
