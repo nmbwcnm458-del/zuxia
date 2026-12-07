@@ -1,6 +1,6 @@
 # 足下成长系统评估刷题  
 对接deepseek API 自动做题
-## 使用  
+
 ### 依赖
 requests  
 pySide6  
@@ -8,6 +8,7 @@ playwright
 ```
 pip install requests pySide6 playwright
 ```
+## 使用  
 运行[main.py](https://github.com/nmbwcnm458-del/zuxia/releases/download/)  
 出现界面后点击启动Edge(9222)  
 登陆账号打开评估页面即可  
