@@ -9,7 +9,7 @@ playwright
 pip install requests pySide6 playwright
 ```
 ## 使用  
-运行[main.py](https://github.com/nmbwcnm458-del/zuxia/releases/download/v1.0.0/main.py)  
+运行[main.py](https://github.com/nmbwcnm458-del/zuxia/releases/download/v1.1.0/main.py)  
 出现界面后点击启动Edge(9222)  
 登陆账号打开评估页面即可  
 运行后题库保存至question_bank.json
